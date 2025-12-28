@@ -1,0 +1,15 @@
+<body>
+  <h3>Web development front end skills</h3>
+  <ol>
+    <li>HTML</li>
+    <li>GitHub</li>
+    <li>Figma</li>
+    <li>CSS</li>
+    <li>Tailwind CSS / Bootstrap</li>
+  </ol>
+
+  <dl>
+    <dt>Google</dt>
+    <dd>Google is a search engine</dd>
+  </dl>
+</body>
